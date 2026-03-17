@@ -47,10 +47,10 @@ EncryptedMessaging/
 └── requirements.txt
 ```
 
-## Requisitos 
+## Requirements
 
 - Python 3.9+ 
-- Librería cryptography
+- cryptography library
 
 ---
 

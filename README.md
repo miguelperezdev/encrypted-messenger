@@ -112,3 +112,6 @@ python src/client.py
 When opened, the client will prompt for a username through a dialog window. It will then connect to the server configured in config/config.ini.
 
 Multiple instances of client.py can be opened on the same machine or on different machines within the same local network.
+## Licencia
+
+Este proyecto se distribuye bajo la licencia [MIT](LICENSE).
